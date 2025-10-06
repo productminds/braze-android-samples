@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- General configuration -->
+  <!-- The API key is not shown to the user and thus we don't require that it be translated. -->
+  <string translatable="false" name="com_braze_api_key">46577f37-9d05-46ad-8796-cbc68843e23e</string>
+  <string translatable="false" name="com_braze_custom_endpoint">sdk.iad-06.braze.com</string>
+  <integer name="com_braze_logger_initial_log_level">2</integer>
+</resources>
